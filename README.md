@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ZieSocial
 
 Aplikasi sosial media berbasis Flutter (Material 3) dengan pola arsitektur MVVM (`provider`), dukungan mode terang dan gelap, serta dukungan backend opsional dengan fallback data lokal.
@@ -50,3 +51,6 @@ Aplikasi sosial media berbasis Flutter (Material 3) dengan pola arsitektur MVVM 
 - `lib/view/` — Layar aplikasi.
 - `lib/widget/` — Komponen reusable (`AppCard`, `AppAvatar`, `FloatingNavBar`, `AppButton`, `AppTextField`, `EmptyState`, dll.).
 - `test/` — Unit dan widget test.
+=======
+# Ziesocial
+>>>>>>> dc6eb00065a0b42fa519818d930d51dc702c1cbb
